@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huloolya - Shopify Integration Login</title>
+    <link rel="stylesheet" href="/assets/shopify_addons/css/shopify_login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Pattern -->
+    <div class="background-pattern"></div>
+    
+    <!-- Main Container -->
+    <div class="login-container">
+        <!-- Left Side - Branding & Info -->
+        <div class="branding-section">
+            <div class="logo-container">
+                <img src="https://cdn.shopify.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-primary-logo-456baa801ee66a0a435671082365958316831c9960c480451dd0330bcdae304f.svg" alt="Shopify Logo" class="shopify-logo">
+            </div>
+            
+            <div class="branding-content">
+                <h1 class="main-heading">Welcome to Huloolya</h1>
+                <p class="sub-heading">Shopify Integration Platform</p>
+                
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2331/2331966.png" alt="sync">
+                        </div>
+                        <div class="feature-text">
+                            <h3>Real-time Sync</h3>
+                            <p>Seamlessly sync your products and orders</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2331/2331978.png" alt="analytics">
+                        </div>
+                        <div class="feature-text">
+                            <h3>Advanced Analytics</h3>
+                            <p>Track performance with detailed insights</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2331/2331941.png" alt="secure">
+                        </div>
+                        <div class="feature-text">
+                            <h3>Secure & Reliable</h3>
+                            <p>Enterprise-grade security for your data</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-badge">
+                    <span class="badge-icon">🧪</span>
+                    <span class="badge-text">Demo Testing Environment</span>
+                </div>
+            </div>
+            
+            <div class="illustration-container">
+                <img src="https://cdn.shopify.com/shopifycloud/brochure/assets/home/hero-comet-aa276f7dd5de90f977a858ec04c43888a64064c0bd5e0e4009be0e105c7e857d.png" alt="Shopify Illustration" class="hero-illustration">
+            </div>
+        </div>
+        
+        <!-- Right Side - Login Form -->
+        <div class="form-section">
+            <div class="form-wrapper">
+                <div class="company-logo">
+                    <div class="company-icon">H</div>
+                    <h2>Huloolya</h2>
+                </div>
+                
+                <div class="form-header">
+                    <h2 class="form-title">Sign in to your account</h2>
+                    <p class="form-subtitle">Enter your credentials to access the platform</p>
+                </div>
+                
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </span>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="you@huloolya.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password" class="form-label">Password</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                                </svg>
+                            </span>
+                            <input type="password" id="password" name="password" class="form-input" placeholder="Enter your password" required>
+                            <button type="button" class="toggle-password" id="togglePassword">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="remember" id="remember">
+                            <span class="checkbox-text">Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-link">Forgot password?</a>
+                    </div>
+                    
+                    <button type="submit" class="submit-button">
+                        <span class="button-text">Sign In</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                    
+                    <div class="divider">
+                        <span class="divider-text">Or continue with</span>
+                    </div>
+                    
+                    <div class="social-login">
+                        <button type="button" class="social-button google-button">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" alt="Google" class="social-icon">
+                            <span>Google</span>
+                        </button>
+                        <button type="button" class="social-button shopify-button">
+                            <img src="https://cdn-icons-png.flaticon.com/512/825/825461.png" alt="Shopify" class="social-icon">
+                            <span>Shopify</span>
+                        </button>
+                    </div>
+                    
+                    <div class="signup-prompt">
+                        Don't have an account? <a href="#" class="signup-link">Sign up for free</a>
+                    </div>
+                </form>
+                
+                <div class="security-notice">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <span>Your data is protected with 256-bit encryption</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="floating-element element-1">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+        </div>
+        <div class="floating-element element-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+        </div>
+        <div class="floating-element element-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+        </div>
+        <div class="floating-element element-4">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+        </div>
+        <div class="floating-element element-5">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+        </div>
+        <div class="floating-element element-6">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+            </svg>
+        </div>
+    </div>
+    
+    <script>
+        // This is for demo/standalone page only - uses simpler form submission
+        document.addEventListener('DOMContentLoaded', function() {
+            const loginForm = document.getElementById('loginForm');
+            const submitButton = loginForm.querySelector('.submit-button');
+            const emailInput = document.getElementById('email');
+            const passwordInput = document.getElementById('password');
+            const togglePassword = document.getElementById('togglePassword');
+            
+            // Password toggle
+            if (togglePassword && passwordInput) {
+                togglePassword.addEventListener('click', function() {
+                    const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+                    passwordInput.setAttribute('type', type);
+                    
+                    const icon = this.querySelector('svg');
+                    if (type === 'text') {
+                        icon.innerHTML = `
+                            <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                            <line x1="1" y1="1" x2="23" y2="23"></line>
+                        `;
+                    } else {
+                        icon.innerHTML = `
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        `;
+                    }
+                });
+            }
+            
+            // Form submission
+            loginForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                showNotification('info', 'This is a demo page. Use /login for actual authentication.');
+            });
+            
+            // Social buttons
+            const socialButtons = document.querySelectorAll('.social-button');
+            socialButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const provider = this.querySelector('span').textContent;
+                    showNotification('info', provider + ' login is not configured in demo mode');
+                });
+            });
+            
+            // Demo notification after page load
+            setTimeout(function() {
+                showNotification('info', 'Demo Page: Visit /login for actual authentication');
+            }, 1000);
+        });
+        
+        // Notification function
+        function showNotification(type, message) {
+            const existingNotification = document.querySelector('.notification');
+            if (existingNotification) {
+                existingNotification.remove();
+            }
+            
+            const notification = document.createElement('div');
+            notification.className = 'notification notification-' + type;
+            
+            const icons = {
+                success: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>',
+                error: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>',
+                info: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>'
+            };
+            
+            notification.innerHTML = 
+                '<div class="notification-icon">' + icons[type] + '</div>' +
+                '<div class="notification-message">' + message + '</div>' +
+                '<button class="notification-close">' +
+                    '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">' +
+                        '<line x1="18" y1="6" x2="6" y2="18"></line>' +
+                        '<line x1="6" y1="6" x2="18" y2="18"></line>' +
+                    '</svg>' +
+                '</button>';
+            
+            if (!document.getElementById('notification-styles')) {
+                const style = document.createElement('style');
+                style.id = 'notification-styles';
+                style.textContent = `
+                    .notification {
+                        position: fixed; top: 20px; right: 20px; display: flex; align-items: center; gap: 12px;
+                        padding: 16px 20px; background: white; border-radius: 8px;
+                        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15); z-index: 10000;
+                        animation: slideInRight 0.3s ease-out; max-width: 400px;
+                    }
+                    .notification-success { border-left: 4px solid #008060; }
+                    .notification-error { border-left: 4px solid #D72C0D; }
+                    .notification-info { border-left: 4px solid #95BF47; }
+                    .notification-icon { display: flex; flex-shrink: 0; }
+                    .notification-success .notification-icon { color: #008060; }
+                    .notification-error .notification-icon { color: #D72C0D; }
+                    .notification-info .notification-icon { color: #95BF47; }
+                    .notification-message { flex: 1; font-size: 14px; color: #202223; font-weight: 500; }
+                    .notification-close { background: none; border: none; cursor: pointer; padding: 4px; display: flex; color: #8C9196; }
+                    .notification-close:hover { color: #202223; }
+                    @keyframes slideInRight { from { transform: translateX(400px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+                `;
+                document.head.appendChild(style);
+            }
+            
+            document.body.appendChild(notification);
+            
+            const closeButton = notification.querySelector('.notification-close');
+            closeButton.addEventListener('click', function() {
+                notification.remove();
+            });
+            
+            setTimeout(function() {
+                if (notification.parentElement) {
+                    notification.remove();
+                }
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,627 @@
+/* 
+ * Professional Shopify Theme for Frappe/ERPNext
+ * Huloolya Company - Modern & Elegant Design
+ */
+
+:root {
+    /* Shopify Professional Colors */
+    --shopify-green: #95BF47;
+    --shopify-green-dark: #7A9E38;
+    --shopify-green-light: #B4D66C;
+    --shopify-teal: #008060;
+    --shopify-teal-dark: #004C3F;
+    --shopify-teal-light: #1A9977;
+    
+    /* Neutral Palette */
+    --gray-50: #FAFBFB;
+    --gray-100: #F6F6F7;
+    --gray-200: #EBEBEB;
+    --gray-300: #C9CCCF;
+    --gray-400: #8C9196;
+    --gray-500: #6D7175;
+    --gray-600: #202223;
+    --gray-700: #1A1C1D;
+    
+    /* Override Frappe Variables - Subtle & Professional */
+    --primary: #008060 !important;
+    --primary-color: #008060 !important;
+    --primary-dark: #004C3F !important;
+    --primary-light: #1A9977 !important;
+    
+    --accent: #95BF47 !important;
+    --text-color: #202223 !important;
+    --text-muted: #6D7175 !important;
+    --heading-color: #202223 !important;
+    
+    --border-color: #EBEBEB !important;
+    --dark-border-color: #C9CCCF !important;
+    
+    --bg-color: #FFFFFF !important;
+    --bg-light-gray: #F6F6F7 !important;
+    
+    /* Status Colors */
+    --green: #008060 !important;
+    --blue: #006FBB !important;
+    --orange: #FFA724 !important;
+    --red: #DE3618 !important;
+}
+
+/* Primary Button - Professional Shopify Style */
+.btn-primary,
+.btn-primary:not(:disabled):not(.disabled),
+button[data-variant="solid"],
+.primary-action,
+.page-head-content .standard-actions .btn-primary {
+    background: #008060 !important;
+    border: 1px solid #008060 !important;
+    color: white !important;
+    font-weight: 500 !important;
+    border-radius: 4px !important;
+    padding: 8px 16px !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:not(:disabled):not(.disabled):hover,
+button[data-variant="solid"]:hover,
+.primary-action:hover {
+    background: #004C3F !important;
+    border-color: #004C3F !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+    transform: translateY(0px) !important;
+}
+
+.btn-primary:active {
+    background: #003D33 !important;
+    transform: scale(0.98) !important;
+}
+
+/* Secondary Buttons */
+.btn-secondary,
+.btn-default {
+    background: white !important;
+    border: 1px solid #C9CCCF !important;
+    color: #202223 !important;
+    font-weight: 500 !important;
+    border-radius: 4px !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-secondary:hover,
+.btn-default:hover {
+    background: #F6F6F7 !important;
+    border-color: #8C9196 !important;
+    color: #202223 !important;
+}
+
+/* Links and Active States */
+a,
+.link {
+    color: #008060 !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease !important;
+}
+
+a:hover,
+.link:hover {
+    color: #004C3F !important;
+    text-decoration: none !important;
+}
+
+/* Navbar - Clean Professional Design */
+.navbar {
+    background: #202223 !important;
+    border-bottom: none !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+    height: 56px !important;
+}
+
+.navbar .navbar-home {
+    background: #008060 !important;
+    border-radius: 4px !important;
+    padding: 6px 12px !important;
+    margin-right: 12px !important;
+}
+
+.navbar-brand-img,
+.app-logo {
+    filter: brightness(0) invert(1) !important;
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-weight: 500 !important;
+    padding: 8px 12px !important;
+    border-radius: 4px !important;
+    transition: all 0.2s ease !important;
+}
+
+.navbar .nav-link:hover {
+    color: white !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Desk Sidebar - Modern Minimalist */
+.desk-sidebar {
+    background: #FAFBFB !important;
+    border-right: 1px solid #EBEBEB !important;
+}
+
+.desk-sidebar .sidebar-label {
+    color: #202223 !important;
+    font-weight: 500 !important;
+    padding: 10px 16px !important;
+    border-radius: 6px !important;
+    margin: 2px 8px !important;
+    transition: all 0.2s ease !important;
+}
+
+.desk-sidebar .sidebar-label:hover {
+    background: #F6F6F7 !important;
+    color: #008060 !important;
+}
+
+/* Active Sidebar Item */
+.desk-sidebar .sidebar-item.active .sidebar-label,
+.desk-sidebar .sidebar-item.selected .sidebar-label {
+    background: #E8F5F2 !important;
+    color: #008060 !important;
+    font-weight: 600 !important;
+    border-left: none !important;
+}
+
+.desk-sidebar .standard-sidebar-item.selected {
+    border-left: 3px solid #008060 !important;
+}
+
+/* Form Controls - Clean & Modern */
+.form-control,
+.input-with-feedback,
+input,
+textarea,
+select {
+    border: 1px solid #C9CCCF !important;
+    border-radius: 4px !important;
+    transition: all 0.2s ease !important;
+    color: #202223 !important;
+}
+
+.form-control:focus,
+.input-with-feedback:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #008060 !important;
+    box-shadow: 0 0 0 2px rgba(0, 128, 96, 0.1) !important;
+    outline: none !important;
+}
+
+/* Checkboxes and Radio */
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #008060 !important;
+}
+
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+    background-color: #008060 !important;
+    border-color: #008060 !important;
+}
+
+/* Switch/Toggle */
+.custom-switch .custom-control-input:checked ~ .custom-control-label::before {
+    background-color: #008060 !important;
+    border-color: #008060 !important;
+}
+
+/* Tabs - Clean Design */
+.nav-tabs {
+    border-bottom: 1px solid #EBEBEB !important;
+}
+
+.nav-tabs .nav-link {
+    color: #6D7175 !important;
+    border: none !important;
+    border-bottom: 2px solid transparent !important;
+    padding: 12px 16px !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #202223 !important;
+    border-bottom-color: #C9CCCF !important;
+}
+
+.nav-tabs .nav-link.active {
+    color: #008060 !important;
+    border-bottom: 2px solid #008060 !important;
+    background: transparent !important;
+}
+
+/* Badges - Professional */
+.badge-primary,
+.badge.badge-primary {
+    background: #008060 !important;
+    color: white !important;
+    font-weight: 500 !important;
+    padding: 4px 8px !important;
+    border-radius: 4px !important;
+}
+
+.badge-success {
+    background: #008060 !important;
+}
+
+.badge-info {
+    background: #006FBB !important;
+}
+
+/* Progress Bars */
+.progress-bar {
+    background-color: #008060 !important;
+    border-radius: 4px !important;
+}
+
+/* Cards - Clean & Minimal */
+.card {
+    border: 1px solid #EBEBEB !important;
+    border-radius: 8px !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+    transition: all 0.2s ease !important;
+    background: white !important;
+}
+
+.card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08) !important;
+    border-color: #C9CCCF !important;
+}
+
+.card-header {
+    background: white !important;
+    border-bottom: 1px solid #EBEBEB !important;
+    font-weight: 600 !important;
+    color: #202223 !important;
+    padding: 16px !important;
+}
+
+/* Page Header - Professional */
+.page-head {
+    background: white !important;
+    border-bottom: 1px solid #EBEBEB !important;
+    padding: 16px 24px !important;
+}
+
+.page-title {
+    color: #202223 !important;
+    font-weight: 600 !important;
+    font-size: 24px !important;
+}
+
+.page-title .title-text {
+    color: #202223 !important;
+}
+
+/* Indicators - Status Colors */
+.indicator.blue,
+.indicator-pill.blue {
+    background: #006FBB !important;
+}
+
+.indicator.green,
+.indicator-pill.green {
+    background: #008060 !important;
+}
+
+.indicator.orange,
+.indicator-pill.orange {
+    background: #FFA724 !important;
+}
+
+.indicator.red,
+.indicator-pill.red {
+    background: #DE3618 !important;
+}
+
+/* Dropdowns - Modern Shadow */
+.dropdown-menu {
+    border: 1px solid #EBEBEB !important;
+    border-radius: 8px !important;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12) !important;
+    padding: 8px !important;
+}
+
+.dropdown-item {
+    border-radius: 4px !important;
+    padding: 8px 12px !important;
+    transition: all 0.2s ease !important;
+    color: #202223 !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: #F6F6F7 !important;
+    color: #008060 !important;
+}
+
+.dropdown-item.active {
+    background: #E8F5F2 !important;
+    color: #008060 !important;
+    font-weight: 500 !important;
+}
+
+/* Alerts */
+.alert-success {
+    background-color: rgba(0, 128, 96, 0.1) !important;
+    border-color: #008060 !important;
+    color: #004C3F !important;
+}
+
+.alert-info {
+    background-color: rgba(149, 191, 71, 0.1) !important;
+    border-color: #95BF47 !important;
+    color: #5E8E3E !important;
+}
+
+/* List View - Clean Interactions */
+.list-row {
+    border-bottom: 1px solid #EBEBEB !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.list-row:hover {
+    background-color: #FAFBFB !important;
+}
+
+.list-row.selected {
+    background-color: #E8F5F2 !important;
+    border-left: 3px solid #008060 !important;
+}
+
+.list-row-checkbox:checked {
+    background-color: #008060 !important;
+    border-color: #008060 !important;
+}
+
+/* Kanban Board */
+.kanban-column {
+    background: #F6F6F7 !important;
+    border-radius: 8px !important;
+}
+
+.kanban-card:hover {
+    box-shadow: 0 4px 12px rgba(149, 191, 71, 0.2) !important;
+    border-color: #95BF47 !important;
+}
+
+/* Calendar */
+.fc-event,
+.fc-event-dot {
+    background-color: #95BF47 !important;
+    border-color: #5E8E3E !important;
+}
+
+.fc-button-primary {
+    background: #95BF47 !important;
+    border-color: #95BF47 !important;
+}
+
+.fc-button-primary:hover {
+    background: #5E8E3E !important;
+    border-color: #5E8E3E !important;
+}
+
+/* Modal */
+.modal-header {
+    background: linear-gradient(to right, #F6F6F7, #FFFFFF) !important;
+    border-bottom: 2px solid #95BF47 !important;
+}
+
+.modal-footer .btn-primary {
+    background: linear-gradient(135deg, #95BF47, #5E8E3E) !important;
+}
+
+/* Tags */
+.tag,
+.tag-pill {
+    background-color: rgba(149, 191, 71, 0.15) !important;
+    color: #5E8E3E !important;
+    border: 1px solid #95BF47 !important;
+}
+
+.tag:hover,
+.tag-pill:hover {
+    background-color: #95BF47 !important;
+    color: white !important;
+}
+
+/* Scrollbar - Minimal & Clean */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #FAFBFB;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #C9CCCF;
+    border-radius: 4px;
+    transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8C9196;
+}
+
+/* Loading Spinner */
+.spinner-border {
+    border-color: #95BF47 !important;
+    border-right-color: transparent !important;
+}
+
+/* Chart Colors */
+.chart-legend .legend-label {
+    color: #202223 !important;
+}
+
+/* Dashboard Cards */
+.widget {
+    border: 1px solid #E1E3E5 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05) !important;
+    transition: all 0.3s ease !important;
+}
+
+.widget:hover {
+    box-shadow: 0 4px 16px rgba(149, 191, 71, 0.15) !important;
+    border-color: #95BF47 !important;
+}
+
+.widget-head {
+    border-bottom: 2px solid #95BF47 !important;
+    font-weight: 600 !important;
+}
+
+/* Number Cards */
+.number-card {
+    background: linear-gradient(135deg, rgba(149, 191, 71, 0.05), rgba(0, 128, 96, 0.05)) !important;
+    border-left: 4px solid #95BF47 !important;
+}
+
+.number-card:hover {
+    background: linear-gradient(135deg, rgba(149, 191, 71, 0.1), rgba(0, 128, 96, 0.1)) !important;
+}
+
+/* Custom Utility Classes */
+.shopify-accent {
+    color: #008060 !important;
+}
+
+.shopify-bg {
+    background: #008060 !important;
+    color: white !important;
+}
+
+.shopify-border {
+    border-color: #008060 !important;
+}
+
+/* Toasts/Notifications - Clean Design */
+.toast {
+    border-left: 4px solid #008060 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.toast-success {
+    border-left-color: #008060 !important;
+    background: #F0FDF4 !important;
+}
+
+.toast-error {
+    border-left-color: #DE3618 !important;
+    background: #FEF2F2 !important;
+}
+
+.toast-info {
+    border-left-color: #006FBB !important;
+    background: #F0F9FF !important;
+}
+
+/* Print View */
+@media print {
+    .page-head {
+        border-bottom: 2px solid #95BF47 !important;
+    }
+}
+
+/* Dark Mode Adjustments (if enabled) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #A5CF57 !important;
+        --primary-color: #A5CF57 !important;
+    }
+    
+    .btn-primary {
+        background: linear-gradient(135deg, #A5CF57, #7EAE5E) !important;
+    }
+}
+
+/* Custom Badge Component */
+.shopify-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    background: #008060;
+    color: white;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Modal Improvements */
+.modal-content {
+    border-radius: 8px !important;
+    border: none !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.modal-header {
+    background: white !important;
+    border-bottom: 1px solid #EBEBEB !important;
+    padding: 20px 24px !important;
+}
+
+.modal-title {
+    font-weight: 600 !important;
+    color: #202223 !important;
+}
+
+.modal-footer {
+    background: white !important;
+    border-top: 1px solid #EBEBEB !important;
+    padding: 16px 24px !important;
+}
+
+/* Data Table Enhancements */
+.datatable {
+    border: 1px solid #EBEBEB !important;
+    border-radius: 8px !important;
+}
+
+.datatable .dt-row {
+    border-bottom: 1px solid #EBEBEB !important;
+}
+
+.datatable .dt-row:hover {
+    background: #FAFBFB !important;
+}
+
+/* Page Actions */
+.page-head-content .standard-actions {
+    gap: 8px !important;
+}
+
+/* Form Improvements */
+.frappe-control {
+    margin-bottom: 16px !important;
+}
+
+.frappe-control label {
+    color: #202223 !important;
+    font-weight: 500 !important;
+    margin-bottom: 6px !important;
+}
+
+/* Form Sidebar */
+.form-sidebar .sidebar-label {
+    color: #202223 !important;
+}
+
+.form-sidebar .sidebar-label.active {
+    color: #95BF47 !important;
+    font-weight: 600 !important;
+}
+

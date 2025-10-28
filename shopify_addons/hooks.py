@@ -24,13 +24,16 @@ app_license = "mit"
 # Includes in <head>
 # ------------------
 
-# include js, css files in header of desk.html
-# app_include_css = "/assets/shopify_addons/css/shopify_addons.css"
+# include js, css files in header of desk.html (Shopify Theme)
+# app_include_css = "/assets/shopify_addons/css/shopify_theme.css"
 # app_include_js = "/assets/shopify_addons/js/shopify_addons.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/shopify_addons/css/shopify_addons.css"
-# web_include_js = "/assets/shopify_addons/js/shopify_addons.js"
+web_include_css = [
+	"/assets/shopify_addons/css/shopify_login.css"
+	# "/assets/shopify_addons/css/shopify_theme.css"
+]
+# web_include_js = "/assets/shopify_addons/js/shopify_login.js"
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "shopify_addons/public/scss/website"
@@ -63,6 +66,13 @@ app_license = "mit"
 # role_home_page = {
 # 	"Role": "home_page"
 # }
+
+# Website Route Rules
+# -------------------
+# Override standard routes
+website_route_rules = [
+	{"from_route": "/login", "to_route": "login"},
+]
 
 # Generators
 # ----------
